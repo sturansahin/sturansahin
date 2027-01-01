@@ -4,7 +4,7 @@
   </picture>
 </h1>
 
-<p align="center"><strong>Software development · Mobile apps · Games</strong></p>
+<p align="center"><strong>Software development · Mobile Apps · Games</strong></p>
 
 <p align="center">
   <a href="https://github.com/sturansahin"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-242938?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD"></a>
@@ -37,15 +37,15 @@
   <br>[Source code](https://github.com/sturansahin/bm-proje)
 - **NGSIM I-80** · Traffic-data project comparing lane-change prediction at different sampling rates. It includes data preparation, exploratory analysis and model evaluation with Jupyter, pandas and scikit-learn.
   <br>[Source code](https://github.com/sturansahin/vbg-proje)
+- **Trash Takip** · Municipal fleet-tracking prototype with live maps, route management and vehicle assignments. Built with Flask, MySQL, Leaflet and Docker Compose.
+  <br>[Source Code](https://github.com/sturansahin/trashtakip)
 
 ### Private projects and team contributions
 
 - **Pow in Lumine** · Godot and GDScript desktop game that combines lighthouse defense, sprite-stacked visuals and upgrade progression.
-- **Akıllı Belediye** · Municipal fleet-tracking prototype with live maps, route management and vehicle assignments. Built with Flask, MySQL, Leaflet and Docker Compose.
-- **Cube Tower · ANSSOFT** · Unity and C# roguelite tower-defense prototype. I contributed desktop input, settings, localization and persistent progression systems.
-- **CustomsIQ** · Contributed to restructuring Python modules and adding regression checks for customs and foreign-trade workflows.
 
-[All public repositories](https://github.com/sturansahin?tab=repositories)
+- **Cube Tower · ANSSOFT** · Unity and C# roguelite tower-defense prototype. I contributed desktop input, settings, localization and persistent progression systems.
+
 
 ## Tech stack
 
