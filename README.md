@@ -20,16 +20,16 @@
 
 </div>
 
-## Selected projects
+## Selected Projects
 
-### Released products
+### Released Products
 
 - **VocBee** · Vocabulary learning app built with TypeScript, React Native, Expo and Firebase. I built the Unity-based Bee Runner practice game and integrated it through native Kotlin and Swift bridges.
   <br>[App Store](https://apps.apple.com/tr/app/vocbee-vocabulary-builder/id6760262917) · [Source code](https://github.com/sturansahin/vocbee)
 - **Cube Hue Sort** · A released 3D color-sorting puzzle I developed during my ANSSOFT internship. I worked on touch interaction, hue validation, cloud saves and leaderboards in Unity and C#.
   <br>[Google Play](https://play.google.com/store/apps/details?id=com.anssoft.cubehuesort) · [App Store](https://apps.apple.com/gb/app/cube-hue-sort/id6792917187) · [Project notes](https://tr.linkedin.com/posts/turan-%C5%9Fahin-097b50267_unity-csharp-gamedevelopment-activity-7496542005695684609-U-7F)
 
-### Public portfolio projects
+### Public Portfolio Projects
 
 - **MatrahDesk** · A bookkeeping portfolio demo with invoice review and approval workflows. It combines an Angular and Electron desktop client, a Flutter app and an ASP.NET Core API with SQL Server and Docker.
   <br>[Architecture](https://github.com/sturansahin/MatrahDesk) · [API](https://github.com/sturansahin/matrah-api) · [Desktop](https://github.com/sturansahin/matrah-desktop) · [Mobile](https://github.com/sturansahin/matrah-mobile)
@@ -40,44 +40,44 @@
 - **Trash Takip** · Municipal fleet-tracking prototype with live maps, route management and vehicle assignments. Built with Flask, MySQL, Leaflet and Docker Compose.
   <br>[Source Code](https://github.com/sturansahin/trashtakip)
 
-### Private projects and team contributions
+### Private Projects and Team Contributions
 
 - **Pow in Lumine** · Godot and GDScript desktop game that combines lighthouse defense, sprite-stacked visuals and upgrade progression.
 
 - **Cube Tower · ANSSOFT** · Unity and C# roguelite tower-defense prototype. I contributed desktop input, settings, localization and persistent progression systems.
 
 
-## Tech stack
+## Tech Stack
 
-### Programming and scripting
+### Programming and Scripting
 
 <p>
   <a href="https://skillicons.dev/"><img src="https://skillicons.dev/icons?i=c,cs,py,ts,js,dart,kotlin,swift,powershell&amp;theme=dark&amp;perline=5" alt="C · C# · Python · TypeScript · JavaScript · Dart · Kotlin · Swift · PowerShell"></a><br>
   <sub>C · C# · Python · TypeScript · JavaScript · Dart · Kotlin · Swift · PowerShell · GDScript · SQL · HLSL / ShaderLab</sub>
 </p>
 
-### Web and mobile
+### Web and Mobile
 
 <p>
   <a href="https://skillicons.dev/"><img src="https://skillicons.dev/icons?i=html,css,sass,nodejs,react,nextjs,angular,electron,flutter,tailwind&amp;theme=dark&amp;perline=5" alt="HTML · CSS · Sass · Node.js · React · Next.js · Angular · Electron · Flutter · Tailwind CSS"></a><br>
   <sub>HTML · CSS · Sass · Node.js · React / React Native · Expo · Next.js · Angular · Electron · Flutter · Tailwind CSS</sub>
 </p>
 
-### Backend and data
+### Backend and Data
 
 <p>
   <a href="https://skillicons.dev/"><img src="https://skillicons.dev/icons?i=dotnet,flask,mysql,firebase,sklearn&amp;theme=dark&amp;perline=5" alt=".NET · Flask · MySQL · Firebase · scikit-learn"></a><br>
   <sub>ASP.NET Core · EF Core · Flask · SQL Server · MySQL · Firebase / Firestore · Jupyter · pandas · NumPy · scikit-learn</sub>
 </p>
 
-### Games and simulation
+### Games and Simulation
 
 <p>
   <a href="https://skillicons.dev/"><img src="https://skillicons.dev/icons?i=unity,godot&amp;theme=dark&amp;perline=5" alt="Unity · Godot"></a><br>
   <sub>Unity · Godot · CARLA</sub>
 </p>
 
-### Infrastructure and testing
+### Infrastructure and Testing
 
 <p>
   <a href="https://skillicons.dev/"><img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,git,githubactions,jest&amp;theme=dark&amp;perline=5" alt="Linux · Docker · Kubernetes · Nginx · Git · GitHub Actions · Jest"></a><br>
