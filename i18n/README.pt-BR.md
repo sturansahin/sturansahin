@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/profile-cover.jpg" width="100%" alt="Uma fita de vidro torcida sobre um fundo azul-escuro.">
+  <img src="../assets/profile-cover.png" width="100%" alt="Uma fita de vidro em tons de lavanda e menta com a forma do símbolo do infinito.">
 </p>
 
 <h1 align="center">Turan Şahin</h1>

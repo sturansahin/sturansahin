@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/profile-cover.jpg" width="100%" alt="深靛蓝背景上盘旋的玻璃丝带。">
+  <img src="../assets/profile-cover.png" width="100%" alt="淡紫与薄荷色的玻璃丝带弯成无穷符号。">
 </p>
 
 <h1 align="center">Turan Şahin</h1>

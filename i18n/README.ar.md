@@ -1,7 +1,7 @@
 <div dir="rtl" lang="ar">
 
 <p align="center">
-  <img src="../assets/profile-cover.jpg" width="100%" alt="شريط زجاجي ملتف على خلفية زرقاء داكنة.">
+  <img src="../assets/profile-cover.png" width="100%" alt="شريط زجاجي بدرجات الخزامى والنعناع على شكل رمز اللانهاية.">
 </p>
 
 <h1 align="center">Turan Şahin</h1>

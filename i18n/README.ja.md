@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/profile-cover.jpg" width="100%" alt="濃紺の背景に浮かぶ、ねじれたガラスのリボン。">
+  <img src="../assets/profile-cover.png" width="100%" alt="ラベンダー色とミント色のガラスのリボンが無限大の形を描いている。">
 </p>
 
 <h1 align="center">Turan Şahin</h1>

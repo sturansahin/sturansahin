@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/profile-cover.jpg" width="100%" alt="Ein geschwungenes Glasband vor einem dunkelblauen Himmel.">
+  <img src="../assets/profile-cover.png" width="100%" alt="Ein Glasband in Lavendel und Mint in Form eines Unendlichkeitszeichens.">
 </p>
 
 <h1 align="center">Turan Şahin</h1>

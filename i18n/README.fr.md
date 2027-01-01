@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/profile-cover.jpg" width="100%" alt="Un ruban de verre torsadé sur un fond bleu nuit.">
+  <img src="../assets/profile-cover.png" width="100%" alt="Un ruban de verre lavande et menthe en forme de symbole de l’infini.">
 </p>
 
 <h1 align="center">Turan Şahin</h1>

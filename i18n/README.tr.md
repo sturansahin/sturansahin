@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/profile-cover.jpg" width="100%" alt="Koyu lacivert bir zeminde kıvrılan cam şerit.">
+  <img src="../assets/profile-cover.png" width="100%" alt="Sonsuzluk işareti biçiminde kıvrılan lavanta ve nane tonlarında cam şerit.">
 </p>
 
 <h1 align="center">Turan Şahin</h1>

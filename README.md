@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-cover.jpg" width="100%" alt="A glass ribbon twisting through a dark indigo sky.">
+  <img src="assets/profile-cover.png" width="100%" alt="A lavender and mint glass ribbon bent into an infinity loop.">
 </p>
 
 <h1 align="center">Turan Şahin</h1>
