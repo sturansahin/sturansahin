@@ -1,7 +1,6 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
-    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+    <img src="../assets/profile-title.svg" width="420" alt="TURAN ŞAHİN">
   </picture>
 </h1>
 
@@ -21,8 +20,6 @@
 
 </div>
 
-<p align="center"><sub><a href="https://support.google.com/chrome/answer/173424">如需使用其他语言阅读，请使用浏览器的网页翻译功能。</a></sub></p>
-
 ## 精选项目
 
 ### 已发布产品
@@ -40,15 +37,13 @@
   <br>[源代码](https://github.com/sturansahin/bm-proje)
 - **NGSIM I-80** · 比较不同采样频率下车道变换预测效果的交通数据项目。使用 Jupyter、pandas 和 scikit-learn 进行数据准备、探索和模型评估。
   <br>[源代码](https://github.com/sturansahin/vbg-proje)
+- **Trash Takip** · 市政车队追踪原型，包含实时地图、路线管理和车辆分配。使用 Flask、MySQL、Leaflet 和 Docker Compose。
+  <br>[源代码](https://github.com/sturansahin/trashtakip)
 
 ### 私有项目与团队贡献
 
 - **Pow in Lumine** · 用 Godot 和 GDScript 开发的桌面游戏，结合灯塔防御、精灵图层叠美术和升级机制。
-- **Akıllı Belediye** · 市政车队追踪原型，包含实时地图、路线管理和车辆分配。使用 Flask、MySQL、Leaflet 和 Docker Compose。
 - **Cube Tower · ANSSOFT** · 使用 Unity 和 C# 开发的轻度肉鸽塔防原型。我参与了 PC 操作、设置、本地化和长期成长系统的开发。
-- **CustomsIQ** · 参与重构面向海关和外贸业务的 Python 模块，并补充回归检查。
-
-[全部公开仓库](https://github.com/sturansahin?tab=repositories)
 
 ## 技术栈
 

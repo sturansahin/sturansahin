@@ -1,6 +1,6 @@
 <h1 align="center">
   <picture>
-    <img src="assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+    <img src="assets/profile-title.svg" width="420" alt="TURAN ŞAHİN">
   </picture>
 </h1>
 

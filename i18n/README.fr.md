@@ -1,7 +1,6 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
-    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+    <img src="../assets/profile-title.svg" width="420" alt="TURAN ŞAHİN">
   </picture>
 </h1>
 
@@ -21,8 +20,6 @@
 
 </div>
 
-<p align="center"><sub><a href="https://support.google.com/chrome/answer/173424">Pour les autres langues, utilise la traduction de pages de ton navigateur.</a></sub></p>
-
 ## Projets sélectionnés
 
 ### Produits publiés
@@ -40,15 +37,13 @@
   <br>[Code source](https://github.com/sturansahin/bm-proje)
 - **NGSIM I-80** · Étude de données routières comparant la prédiction des changements de voie à différentes fréquences d’échantillonnage. Préparation, exploration et évaluation des modèles avec Jupyter, pandas et scikit-learn.
   <br>[Code source](https://github.com/sturansahin/vbg-proje)
+- **Trash Takip** · Prototype de suivi de flotte municipale avec carte en direct, gestion d’itinéraires et affectation de véhicules. Développé avec Flask, MySQL, Leaflet et Docker Compose.
+  <br>[Code source](https://github.com/sturansahin/trashtakip)
 
 ### Projets privés et contributions en équipe
 
 - **Pow in Lumine** · Jeu de bureau sous Godot et GDScript qui combine la défense d’un phare, des sprites empilés et un système d’améliorations.
-- **Akıllı Belediye** · Prototype de suivi de flotte municipale avec carte en direct, gestion d’itinéraires et affectation de véhicules. Développé avec Flask, MySQL, Leaflet et Docker Compose.
 - **Cube Tower · ANSSOFT** · Prototype de tower defense roguelite en Unity et C#. J’ai contribué aux commandes sur PC, aux réglages, à la localisation et à la progression persistante.
-- **CustomsIQ** · Contribution à la réorganisation de modules Python et à l’ajout de tests de régression pour des processus douaniers et de commerce extérieur.
-
-[Tous les dépôts publics](https://github.com/sturansahin?tab=repositories)
 
 ## Technologies
 

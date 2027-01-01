@@ -1,7 +1,6 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
-    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+    <img src="../assets/profile-title.svg" width="420" alt="TURAN ŞAHİN">
   </picture>
 </h1>
 
@@ -21,8 +20,6 @@
 
 </div>
 
-<p align="center"><sub><a href="https://support.google.com/chrome/answer/173424">Diğer diller için tarayıcının sayfa çevirisini kullanabilirsin.</a></sub></p>
-
 ## Öne çıkan projeler
 
 ### Yayımlanmış ürünler
@@ -40,15 +37,13 @@
   <br>[Kaynak kod](https://github.com/sturansahin/bm-proje)
 - **NGSIM I-80** · Farklı örnekleme sıklıklarında şerit değiştirme tahminini karşılaştıran trafik verisi çalışması. Jupyter, pandas ve scikit-learn ile veri hazırlama, keşifçi analiz ve model değerlendirmesi içeriyor.
   <br>[Kaynak kod](https://github.com/sturansahin/vbg-proje)
+- **Trash Takip** · Canlı harita, rota yönetimi ve araç ataması içeren belediye filo takip prototipi. Flask, MySQL, Leaflet ve Docker Compose kullanıyor.
+  <br>[Kaynak kod](https://github.com/sturansahin/trashtakip)
 
 ### Özel projeler ve ekip katkıları
 
 - **Pow in Lumine** · Godot ve GDScript ile geliştirdiğim masaüstü oyununda deniz feneri savunması, katmanlı sprite görselleri ve yükseltme sistemi bulunuyor.
-- **Akıllı Belediye** · Canlı harita, rota yönetimi ve araç ataması içeren belediye filo takip prototipi. Flask, MySQL, Leaflet ve Docker Compose kullanıyor.
 - **Cube Tower · ANSSOFT** · Unity ve C# ile geliştirilen roguelite kule savunma prototipi. PC kontrol sistemi, ayarlar, yerelleştirme ve kalıcı ilerleme üzerinde çalıştım.
-- **CustomsIQ** · Gümrük ve dış ticaret iş akışları için Python modüllerinin yeniden düzenlenmesine ve regresyon kontrollerine katkı sundum.
-
-[Herkese açık tüm depolar](https://github.com/sturansahin?tab=repositories)
 
 ## Kullandığım teknolojiler
 

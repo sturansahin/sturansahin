@@ -2,8 +2,7 @@
 
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
-    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+    <img src="../assets/profile-title.svg" width="420" alt="TURAN ŞAHİN">
   </picture>
 </h1>
 
@@ -23,8 +22,6 @@
 
 </div>
 
-<p align="center"><sub><a href="https://support.google.com/chrome/answer/173424">للغات الأخرى، يمكنك استخدام ميزة ترجمة الصفحات في متصفحك.</a></sub></p>
-
 ## مشاريع مختارة
 
 ### منتجات منشورة
@@ -42,15 +39,13 @@
   <br>[الشيفرة المصدرية](https://github.com/sturansahin/bm-proje)
 - **NGSIM I-80** · مشروع لبيانات المرور يقارن التنبؤ بتغيير المسارات عند ترددات أخذ عينات مختلفة. يشمل إعداد البيانات واستكشافها وتقييم النماذج باستخدام Jupyter وpandas وscikit-learn.
   <br>[الشيفرة المصدرية](https://github.com/sturansahin/vbg-proje)
+- **Trash Takip** · نموذج أولي لتتبّع أسطول بلدي مع خرائط مباشرة وإدارة المسارات وتعيين المركبات. يستخدم Flask وMySQL وLeaflet وDocker Compose.
+  <br>[الشيفرة المصدرية](https://github.com/sturansahin/trashtakip)
 
 ### مشاريع خاصة ومساهمات جماعية
 
 - **Pow in Lumine** · لعبة لسطح المكتب طوّرتها باستخدام Godot وGDScript تجمع بين الدفاع عن منارة ورسومات مبنية من طبقات صور ونظام تطوير.
-- **Akıllı Belediye** · نموذج أولي لتتبّع أسطول بلدي مع خرائط مباشرة وإدارة المسارات وتعيين المركبات. يستخدم Flask وMySQL وLeaflet وDocker Compose.
 - **Cube Tower · ANSSOFT** · نموذج لعبة دفاع عن الأبراج بأسلوب roguelite باستخدام Unity وC#. ساهمت في التحكم على الحاسوب والإعدادات والتوطين ونظام التقدّم الدائم.
-- **CustomsIQ** · ساهمت في إعادة تنظيم وحدات Python وإضافة اختبارات تراجعية لمسارات عمل الجمارك والتجارة الخارجية.
-
-[جميع المستودعات العامة](https://github.com/sturansahin?tab=repositories)
 
 ## التقنيات
 

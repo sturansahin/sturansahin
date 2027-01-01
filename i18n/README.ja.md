@@ -1,7 +1,6 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
-    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+    <img src="../assets/profile-title.svg" width="420" alt="TURAN ŞAHİN">
   </picture>
 </h1>
 
@@ -21,8 +20,6 @@
 
 </div>
 
-<p align="center"><sub><a href="https://support.google.com/chrome/answer/173424">その他の言語で読むには、ブラウザーのページ翻訳機能をご利用ください。</a></sub></p>
-
 ## 主なプロジェクト
 
 ### 公開済みの製品
@@ -40,15 +37,13 @@
   <br>[ソースコード](https://github.com/sturansahin/bm-proje)
 - **NGSIM I-80** · サンプリング頻度による車線変更予測の違いを比較した交通データ分析です。Jupyter、pandas、scikit-learn で前処理、探索的分析、モデル評価を行いました。
   <br>[ソースコード](https://github.com/sturansahin/vbg-proje)
+- **Trash Takip** · 自治体の車両追跡プロトタイプです。リアルタイム地図、ルート管理、車両割り当てを Flask、MySQL、Leaflet、Docker Compose で実装しています。
+  <br>[ソースコード](https://github.com/sturansahin/trashtakip)
 
 ### 非公開プロジェクトとチーム開発
 
 - **Pow in Lumine** · Godot と GDScript で開発したデスクトップゲームです。灯台の防衛、重ねたスプライトによる表現、強化要素を組み合わせています。
-- **Akıllı Belediye** · 自治体の車両追跡プロトタイプです。リアルタイム地図、ルート管理、車両割り当てを Flask、MySQL、Leaflet、Docker Compose で実装しています。
 - **Cube Tower · ANSSOFT** · Unity と C# を使ったローグライト・タワーディフェンスの試作です。PC 操作、設定、ローカライズ、プレイをまたぐ成長システムに携わりました。
-- **CustomsIQ** · 通関と貿易の業務フロー向けに、Python モジュールの再構成と回帰テストの追加に貢献しました。
-
-[すべての公開リポジトリ](https://github.com/sturansahin?tab=repositories)
 
 ## 使用技術
 
