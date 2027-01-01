@@ -6,6 +6,13 @@
   </picture>
 </h1>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/welcome-platform.png">
+    <img src="../assets/welcome-platform.gif" width="720" alt="يقفز توران المرسوم بالبكسل فوق أنبوبين، ويلوح تحت فقاعة WELCOME، ثم يهرب من روبوت يطارده.">
+  </picture>
+</p>
+
 <p align="center"><strong>تطوير البرمجيات · تطبيقات الهواتف · الألعاب</strong></p>
 
 <p align="center">

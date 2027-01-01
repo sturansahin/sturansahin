@@ -4,6 +4,13 @@
   </picture>
 </h1>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/welcome-platform.png">
+    <img src="assets/welcome-platform.gif" width="720" alt="Pixel-art Turan jumps two pipes, waves beneath a WELCOME bubble and runs from a pursuing robot.">
+  </picture>
+</p>
+
 <p align="center"><strong>Software Development · Mobile Apps · Games</strong></p>
 
 <p align="center">

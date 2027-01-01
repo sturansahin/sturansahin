@@ -4,6 +4,13 @@
   </picture>
 </h1>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/welcome-platform.png">
+    <img src="../assets/welcome-platform.gif" width="720" alt="像素角色 Turan 跳过两根管道，在 WELCOME 气泡下挥手，然后跑开躲避追来的机器人。">
+  </picture>
+</p>
+
 <p align="center"><strong>软件开发 · 移动应用 · 游戏</strong></p>
 
 <p align="center">

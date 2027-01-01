@@ -4,6 +4,13 @@
   </picture>
 </h1>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/welcome-platform.png">
+    <img src="../assets/welcome-platform.gif" width="720" alt="Turan en pixel art salta dos tuberías, saluda bajo un globo WELCOME y huye de un robot.">
+  </picture>
+</p>
+
 <p align="center"><strong>Desarrollo de software · Aplicaciones móviles · Videojuegos</strong></p>
 
 <p align="center">

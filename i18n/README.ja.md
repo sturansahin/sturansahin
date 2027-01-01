@@ -4,6 +4,13 @@
   </picture>
 </h1>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/welcome-platform.png">
+    <img src="../assets/welcome-platform.gif" width="720" alt="ピクセルアートのTuranが二本のパイプを飛び越え、WELCOMEの吹き出しの下で手を振り、ロボットから逃げます。">
+  </picture>
+</p>
+
 <p align="center"><strong>ソフトウェア開発 · モバイルアプリ · ゲーム</strong></p>
 
 <p align="center">
