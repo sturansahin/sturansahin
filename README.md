@@ -11,7 +11,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Software Development · Mobile Apps · Games</strong></p>
+<p align="center"><strong>Software Developer · Mobile Apps · Game Developer</strong></p>
 
 <p align="center">
   <a href="https://github.com/sturansahin"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-242938?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD"></a>
