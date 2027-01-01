@@ -4,7 +4,6 @@
 
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-title.png">
     <img src="assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
   </picture>
 </h1>
