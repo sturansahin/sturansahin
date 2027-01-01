@@ -2,7 +2,12 @@
   <img src="../assets/profile-cover.png" width="100%" alt="淡紫与薄荷色的玻璃丝带弯成无穷符号。">
 </p>
 
-<h1 align="center">Turan Şahin</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
+    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+  </picture>
+</h1>
 
 <p align="center"><strong>移动应用 · 游戏开发</strong></p>
 

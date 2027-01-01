@@ -2,7 +2,12 @@
   <img src="../assets/profile-cover.png" width="100%" alt="ラベンダー色とミント色のガラスのリボンが無限大の形を描いている。">
 </p>
 
-<h1 align="center">Turan Şahin</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
+    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+  </picture>
+</h1>
 
 <p align="center"><strong>モバイルアプリ · ゲーム開発</strong></p>
 

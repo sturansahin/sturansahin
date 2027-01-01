@@ -2,7 +2,12 @@
   <img src="../assets/profile-cover.png" width="100%" alt="Sonsuzluk işareti biçiminde kıvrılan lavanta ve nane tonlarında cam şerit.">
 </p>
 
-<h1 align="center">Turan Şahin</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
+    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+  </picture>
+</h1>
 
 <p align="center"><strong>Mobil uygulamalar · Oyun geliştirme</strong></p>
 

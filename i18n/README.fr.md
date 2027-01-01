@@ -2,7 +2,12 @@
   <img src="../assets/profile-cover.png" width="100%" alt="Un ruban de verre lavande et menthe en forme de symbole de l’infini.">
 </p>
 
-<h1 align="center">Turan Şahin</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/profile-title.png">
+    <img src="../assets/profile-title.gif" width="420" alt="TURAN ŞAHİN">
+  </picture>
+</h1>
 
 <p align="center"><strong>Applications mobiles · Développement de jeux</strong></p>
 
