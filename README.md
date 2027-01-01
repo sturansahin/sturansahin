@@ -6,7 +6,7 @@
   </picture>
 </h1>
 
-<p align="center"><strong>Mobile apps · Game development</strong></p>
+<p align="center"><strong>Mobile Apps · Game Development</strong></p>
 
 <p align="center">
   <a href="https://github.com/sturansahin"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-242938?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD"></a>
@@ -21,8 +21,6 @@
 **English** · [Türkçe](i18n/README.tr.md) · [Deutsch](i18n/README.de.md) · [Español](i18n/README.es.md) · [Français](i18n/README.fr.md) · [Português](i18n/README.pt-BR.md) · [العربية](i18n/README.ar.md) · [日本語](i18n/README.ja.md) · [简体中文](i18n/README.zh-Hans.md)
 
 </div>
-
-<p align="center"><sub><a href="https://support.google.com/chrome/answer/173424">Use your browser’s page translation for other languages.</a></sub></p>
 
 ## Tech stack
 
