@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/sturansahin"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-242938?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD"></a>
-  <a href="https://www.linkedin.com/in/turan-%C5%9Fahin-097b50267/"><img alt="LinkedIn" width="28" height="28" src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark"></a>
+  <a href="https://www.linkedin.com/in/turan-%C5%9Fahin-097b50267/"><img alt="LinkedIn" src="../assets/linkedin-badge.svg"></a>
   <a href="https://x.com/tuartsad"><img alt="X" src="https://img.shields.io/badge/X-242938?style=for-the-badge&amp;logo=x&amp;logoColor=C4B5FD"></a>
   <a href="https://www.instagram.com/sturansahin/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-242938?style=for-the-badge&amp;logo=instagram&amp;logoColor=C4B5FD"></a>
   <a href="https://open.spotify.com/playlist/6OP4ZLKhtX0pljM1MuA62B?si=b0926516950f4774"><img alt="Playlist Spotify" src="https://img.shields.io/badge/Spotify_Playlist-242938?style=for-the-badge&amp;logo=spotify&amp;logoColor=8BE9D4"></a>
