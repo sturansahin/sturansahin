@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/profile-cover.png" width="100%" alt="A lavender and mint glass ribbon bent into an infinity loop.">
-</p>
+
 
 <h1 align="center">
   <picture>
