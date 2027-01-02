@@ -5,10 +5,7 @@
 </h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/welcome-platform.png">
-    <img src="../assets/welcome-platform.gif" width="720" alt="Turan em pixel art pula dois canos, acena sob um balão WELCOME e foge de um robô.">
-  </picture>
+  <img src="../assets/welcome-platform.svg" width="720" alt="Turan em pixel art pula dois canos, acena sob um balão WELCOME e foge de um robô.">
 </p>
 
 <p align="center"><strong>Desenvolvimento de software · Aplicativos móveis · Jogos</strong></p>

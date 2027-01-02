@@ -5,10 +5,7 @@
 </h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/welcome-platform.png">
-    <img src="../assets/welcome-platform.gif" width="720" alt="Pixel-Turan springt über zwei Rohre, winkt unter einer WELCOME-Sprechblase und läuft vor einem Roboter davon.">
-  </picture>
+  <img src="../assets/welcome-platform.svg" width="720" alt="Pixel-Turan springt über zwei Rohre, winkt unter einer WELCOME-Sprechblase und läuft vor einem Roboter davon.">
 </p>
 
 <p align="center"><strong>Softwareentwicklung · Mobile Apps · Spiele</strong></p>

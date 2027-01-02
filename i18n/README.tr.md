@@ -5,10 +5,7 @@
 </h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="../assets/welcome-platform.png">
-    <img src="../assets/welcome-platform.gif" width="720" alt="Piksel Turan iki borunun üzerinden atlıyor, WELCOME balonuyla el sallıyor ve peşindeki robottan kaçıyor.">
-  </picture>
+  <img src="../assets/welcome-platform.svg" width="720" alt="Piksel Turan iki borunun üzerinden atlıyor, WELCOME balonuyla el sallıyor ve peşindeki robottan kaçıyor.">
 </p>
 
 <p align="center"><strong>Yazılım geliştirme · Mobil uygulamalar · Oyunlar</strong></p>
